@@ -1,8 +1,8 @@
-# One Packet Noodles
+# One Packet Noodles v2
 
-One genius upgrade for a single packet of instant noodles — smoke the broth
-with a toasted lapsang souchong tea bag for a campfire depth that tastes
-hours-slow-cooked.
+One genius upgrade for a single packet of instant noodles — grate frozen
+bottarga over the finished bowl so briny amber snow melts into the steam
+until the noodles taste sea-aged, not instant.
 
 Entry for the make.fun bounty "One Packet, One Genius Upgrade".
 
