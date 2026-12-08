@@ -1,4 +1,4 @@
-"""One Packet, One Genius Upgrade — entry program.
+"""One Packet, One Genius Upgrade v2 — entry program.
 
 Writes a single-line instant-noodle upgrade to /output/entry.txt.
 Standard library only, no network, deterministic.
@@ -9,10 +9,23 @@ import os
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 
-UPGRADE_LINE = (
-    "Smoke the broth by steeping a toasted lapsang souchong tea bag in it "
-    "for two minutes, lending a campfire depth that tastes hours-slow-cooked."
+MAX_CHARS = 180
+
+LINE_SEGMENTS = (
+    "Grate frozen bottarga over the finished bowl in wide strokes, ",
+    "letting briny amber snow melt into the steam until the noodles ",
+    "taste sea-aged, not instant.",
 )
+
+
+def build_line():
+    line = "".join(LINE_SEGMENTS)
+    if len(line) > MAX_CHARS:
+        raise ValueError("upgrade line exceeds %d chars" % MAX_CHARS)
+    return line
+
+
+UPGRADE_LINE = build_line()
 
 
 def write_entry(path, line):
